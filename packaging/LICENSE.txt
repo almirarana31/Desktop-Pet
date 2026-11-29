@@ -1,0 +1,21 @@
+Pocket Companion artwork
+
+The original pixel sprites and accessories are dedicated to the public domain
+under CC0 1.0 Universal to the extent permitted by law.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Third-party runtime
+
+This bundle uses Qt and Qt for Python (PySide6 and Shiboken).
+Qt licensing: https://doc.qt.io/qt-6/licensing.html
+Qt for Python notices: https://doc.qt.io/qtforpython-6/licenses.html
+Qt open-source binary distribution guidance:
+https://www.qt.io/development/open-source-lgpl-obligations
+
+The Python runtime is distributed under the Python Software Foundation license.
+https://docs.python.org/3/license.html
+The PyInstaller bootloader uses the PyInstaller license and its distribution exception.
+https://pyinstaller.org/en/stable/license.html
+
+These notices identify bundled components. Public redistribution requires
+the applicable third-party terms and corresponding source arrangements.

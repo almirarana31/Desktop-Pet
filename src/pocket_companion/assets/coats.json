@@ -1,0 +1,197 @@
+{
+  "coats": {
+    "cat_black": [
+      "Black",
+      "#3d3943",
+      "#69616c",
+      "#817485",
+      "plain"
+    ],
+    "white": [
+      "White",
+      "#f7f3ed",
+      "#fff9f0",
+      "#a8a1ac",
+      "plain"
+    ],
+    "grey": [
+      "Grey",
+      "#a299a5",
+      "#cfc4ca",
+      "#6f6271",
+      "plain"
+    ],
+    "biscuit": [
+      "Orange tabby",
+      "#d98550",
+      "#ffdbad",
+      "#b86142",
+      "tabby"
+    ],
+    "brown_tabby": [
+      "Brown tabby",
+      "#ad7864",
+      "#efd0aa",
+      "#754a55",
+      "tabby"
+    ],
+    "calico": [
+      "Calico",
+      "#fff0d4",
+      "#db8851",
+      "#52404e",
+      "patch"
+    ],
+    "tuxedo": [
+      "Tuxedo",
+      "#38313b",
+      "#fff2e0",
+      "#675365",
+      "tuxedo"
+    ],
+    "siamese": [
+      "Siamese",
+      "#e9c7a1",
+      "#f6dfbb",
+      "#73535e",
+      "points"
+    ],
+    "cream": [
+      "Cream",
+      "#e9cca5",
+      "#fff1cf",
+      "#bd9277",
+      "plain"
+    ],
+    "tortoiseshell": [
+      "Tortoiseshell",
+      "#503f49",
+      "#c98658",
+      "#88543e",
+      "tortoiseshell"
+    ],
+    "golden": [
+      "Golden",
+      "#dca24f",
+      "#ffdfa1",
+      "#a96b43",
+      "plain"
+    ],
+    "chocolate": [
+      "Chocolate",
+      "#93634d",
+      "#633c3d",
+      "#b57a59",
+      "plain"
+    ],
+    "dog_black": [
+      "Black",
+      "#393444",
+      "#645364",
+      "#806675",
+      "plain"
+    ],
+    "dog_spotted": [
+      "Spotted",
+      "#f8e9db",
+      "#a16957",
+      "#694e54",
+      "speckled"
+    ],
+    "black_tan": [
+      "Black and tan",
+      "#463840",
+      "#c88d60",
+      "#a5694a",
+      "tuxedo"
+    ],
+    "tricolour": [
+      "Tricolour",
+      "#f4e7d5",
+      "#654657",
+      "#b27550",
+      "tricolour"
+    ],
+    "bunny_brown": [
+      "Brown",
+      "#b7896e",
+      "#f0c9a6",
+      "#8a635e",
+      "plain"
+    ],
+    "bunny_black": [
+      "Black",
+      "#433847",
+      "#766071",
+      "#625567",
+      "plain"
+    ],
+    "bunny_spotted": [
+      "Spotted",
+      "#f1e5da",
+      "#a98785",
+      "#876173",
+      "speckled"
+    ],
+    "marshmallow": [
+      "Marshmallow",
+      "#e3d8ed",
+      "#fff4fb",
+      "#ae9bbb",
+      "plain"
+    ],
+    "cocoa": [
+      "Cocoa",
+      "#9b6e66",
+      "#e9b99e",
+      "#714d58",
+      "plain"
+    ],
+    "rose": [
+      "Rose quartz",
+      "#ed9eb3",
+      "#ffe0e6",
+      "#ba668b",
+      "plain"
+    ],
+    "mint": [
+      "Mint cream",
+      "#9acfb0",
+      "#eeffe4",
+      "#5b9c8b",
+      "plain"
+    ]
+  },
+  "species": {
+    "cat": [
+      "cat_black",
+      "white",
+      "grey",
+      "biscuit",
+      "brown_tabby",
+      "calico",
+      "tuxedo",
+      "siamese",
+      "cream",
+      "tortoiseshell"
+    ],
+    "dog": [
+      "golden",
+      "chocolate",
+      "dog_black",
+      "white",
+      "cream",
+      "dog_spotted",
+      "black_tan",
+      "tricolour"
+    ],
+    "bunny": [
+      "white",
+      "bunny_brown",
+      "grey",
+      "bunny_black",
+      "cream",
+      "bunny_spotted"
+    ]
+  }
+}

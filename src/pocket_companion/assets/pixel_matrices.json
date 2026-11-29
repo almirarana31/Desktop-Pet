@@ -1,0 +1,318 @@
+{
+  "cat": {
+    "head": [
+      "..KKKK..........KKKK..",
+      ".KPPPPK........KPPPPK.",
+      ".KPIIPKKKKKKKKKKPIIPK.",
+      ".KPIIPPPPPPPPPPPPIIPK.",
+      ".KPPPPPPPPPPPPPPPPPPK.",
+      ".KPPPPPPPPPPPPPPPPPPK.",
+      ".KPPPPPPPPPPPPPPPPPPK.",
+      "KKPPPEEPPPPPPEEPPPPPKK",
+      ".KPPPKEPPPPPPEKPPPPPK.",
+      "KKPPPPPPPKKPPPPPPPPPKK",
+      ".KPPPPPPSSSSPPPPPPPPK.",
+      "..KKPPPPSSSSPPPPPPKK..",
+      "....KKKKKKKKKKKKKK...."
+    ],
+    "body": [
+      ".KKKKKKKKKKKK.",
+      "KPPPPPPPPPPPPK",
+      "KPPSSSPPPPPPPK",
+      "KPPSSSPPPPPPPK",
+      "KPPSSSPPPPPPK.",
+      "KPPPPPPPPPPK..",
+      ".KKKKKKKKKK..."
+    ],
+    "tail": [
+      "..........KKKK.",
+      ".........KPPPPK",
+      "........KPPPPK.",
+      "......KKPPPKK..",
+      "....KKPPPKK....",
+      "KKKKPPPKK......",
+      "KPPPPKK........",
+      ".KKKK.........."
+    ],
+    "tail_alt": [
+      ".......KKKK....",
+      "......KPPPPK...",
+      ".......KPPPK...",
+      ".......KPPK....",
+      ".....KKPPK.....",
+      "...KKPPPK......",
+      "KKKPPPKK.......",
+      "KPPPKK.........",
+      ".KKK..........."
+    ],
+    "points": {
+      "head": [
+        11,
+        3
+      ],
+      "left_ear": [
+        4,
+        2
+      ],
+      "right_ear": [
+        17,
+        2
+      ],
+      "eyes": [
+        11,
+        7,
+        1.35
+      ],
+      "face": [
+        11,
+        9,
+        1.25
+      ],
+      "neck": [
+        9,
+        3,
+        1.3
+      ],
+      "chest": [
+        9,
+        5
+      ],
+      "back": [
+        13,
+        3
+      ],
+      "body": [
+        9,
+        5
+      ],
+      "tail": [
+        10,
+        5
+      ]
+    },
+    "eyes": [
+      [
+        5,
+        7
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "foot": [
+      "KPPK",
+      "KKKK"
+    ]
+  },
+  "dog": {
+    "head": [
+      ".....KKKKKKKKKKKK.....",
+      "..KKKPPPPPPPPPPPPKKK..",
+      ".KSSKPPPPPPPPPPPPKSSK.",
+      "KSSSKPPPPPPPPPPPPKSSSK",
+      "KSSSKPPPPPPPPPPPPKSSSK",
+      "KSSSKPPPPPPPPPPPPKSSSK",
+      "KSSSKPEEPPPPPPEEPKSSSK",
+      "KSSSKPKEPPPPPPEKPKSSSK",
+      ".KKKKPPPPSSSSPPPPKKKK.",
+      "....KPPPSSKKSSPPPK....",
+      "....KPPPSSSSSSPPPK....",
+      ".....KPPSSKKSSPPK.....",
+      "......KKKKKKKKKK......"
+    ],
+    "body": [
+      ".KKKKKKKKKKKKK.",
+      "KPPPPPPPPPPPPPK",
+      "KPPSSSPPPPPPPPK",
+      "KPPSSSPPPPPPPPK",
+      "KPPSSSPPPPPPPK.",
+      "KPPPPPPPPPPPK..",
+      ".KKKKKKKKKKK..."
+    ],
+    "tail": [
+      ".......KKK.",
+      "......KSPPK",
+      "......KPPK.",
+      ".....KPPPK.",
+      "...KKPPKK..",
+      "KKKPPPK....",
+      "KPPPKK.....",
+      ".KKK......."
+    ],
+    "tail_alt": [
+      ".....KKK...",
+      "....KSPPK..",
+      ".....KPPK..",
+      ".....KPPK..",
+      "....KPPK...",
+      "KKKKPPK....",
+      "KPPPKK.....",
+      ".KKK......."
+    ],
+    "points": {
+      "head": [
+        11,
+        1
+      ],
+      "left_ear": [
+        2,
+        3
+      ],
+      "right_ear": [
+        19,
+        3
+      ],
+      "eyes": [
+        11,
+        6,
+        1.35
+      ],
+      "face": [
+        11,
+        8,
+        1.2
+      ],
+      "neck": [
+        9,
+        3,
+        1.45
+      ],
+      "chest": [
+        9,
+        5
+      ],
+      "back": [
+        13,
+        3
+      ],
+      "body": [
+        10,
+        5
+      ],
+      "tail": [
+        8,
+        3
+      ]
+    },
+    "eyes": [
+      [
+        6,
+        6
+      ],
+      [
+        14,
+        6
+      ]
+    ],
+    "foot": [
+      "KPPPK",
+      "KKKKK"
+    ]
+  },
+  "bunny": {
+    "head": [
+      "....KK.......KK....",
+      "...KPK.....KPK.....",
+      "...KIK.....KIK.....",
+      "...KIK.....KIK.....",
+      "...KIK.....KIK.....",
+      "...KIK.....KIK.....",
+      "...KPK.....KPK.....",
+      "...KPK.....KPK.....",
+      "..KKPKKKKKKKPKK....",
+      ".KPPPPPPPPPPPPPK...",
+      ".KPPPPPPPPPPPPPK...",
+      ".KPPPPPPPPPPPPPK...",
+      ".KPPPEEPPPEEPPPK...",
+      ".KPPPKEPPPEKPPPK...",
+      ".KPPPPPPNPPPPPPK...",
+      ".KPPPPPSSSPPPPPK...",
+      "..KKPPPSSSPPPKK....",
+      "....KKKKKKKKK......"
+    ],
+    "body": [
+      ".KKKKKKKKKK.",
+      "KPPPPPPPPPPK",
+      "KPPSSSPPPPPK",
+      "KPPSSSPPPPPK",
+      "KPPSSSPPPPK.",
+      "KPPPPPPPPK..",
+      ".KKKKKKKK..."
+    ],
+    "tail": [
+      "...KKK...",
+      "..KSSSK..",
+      ".KSSSSSK.",
+      "..KSSSK..",
+      "...KKK..."
+    ],
+    "tail_alt": [
+      "..KKK....",
+      ".KSSSK...",
+      "KSSSSSK..",
+      ".KSSSK...",
+      "..KKK...."
+    ],
+    "points": {
+      "head": [
+        9,
+        8,
+        0.8
+      ],
+      "left_ear": [
+        4,
+        5
+      ],
+      "right_ear": [
+        12,
+        5
+      ],
+      "eyes": [
+        8,
+        12,
+        1.05
+      ],
+      "face": [
+        8,
+        14,
+        1.05
+      ],
+      "neck": [
+        7,
+        3,
+        1.15
+      ],
+      "chest": [
+        7,
+        5
+      ],
+      "back": [
+        11,
+        3
+      ],
+      "body": [
+        8,
+        5
+      ],
+      "tail": [
+        5,
+        2
+      ]
+    },
+    "eyes": [
+      [
+        5,
+        12
+      ],
+      [
+        10,
+        12
+      ]
+    ],
+    "foot": [
+      "KPPK",
+      "KKKK"
+    ]
+  }
+}

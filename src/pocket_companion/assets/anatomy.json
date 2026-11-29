@@ -1,0 +1,35 @@
+{
+  "cat": {
+    "label": "Cat",
+    "layer_order": [
+      "back",
+      "body",
+      "neck",
+      "face",
+      "head",
+      "ear"
+    ]
+  },
+  "dog": {
+    "label": "Dog",
+    "layer_order": [
+      "back",
+      "body",
+      "neck",
+      "face",
+      "ear",
+      "head"
+    ]
+  },
+  "bunny": {
+    "label": "Bunny",
+    "layer_order": [
+      "back",
+      "body",
+      "neck",
+      "face",
+      "head",
+      "ear"
+    ]
+  }
+}

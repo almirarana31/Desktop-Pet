@@ -1,0 +1,1484 @@
+{
+  "strawberry": {
+    "title": "Strawberry hat",
+    "price": 12,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#a24155",
+        "#ec747c"
+      ],
+      "Pastel": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -4,
+          -5
+        ],
+        "pixels": [
+          "...ooo...",
+          "..ogggo..",
+          ".ogaago..",
+          ".oababao.",
+          "oabwbabao",
+          "oabbabbao",
+          ".oaaaaao.",
+          "..ooooo.."
+        ]
+      }
+    ]
+  },
+  "hat": {
+    "title": "Mushroom hat",
+    "price": 12,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#a24155",
+        "#ec747c"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "species": [
+      "cat",
+      "dog"
+    ],
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -6,
+          -5
+        ],
+        "pixels": [
+          "....ooooo....",
+          "...oaaaaao...",
+          "..oawbbwaao..",
+          ".oabbbbbbbao.",
+          "oabwbbbbbwbao",
+          "oaaaaaaaaaaao",
+          ".ooowwwwwooo.",
+          "....ooooo...."
+        ]
+      }
+    ]
+  },
+  "frog": {
+    "title": "Frog hat",
+    "price": 13,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#466d57",
+        "#a4d28c"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -5,
+          -4
+        ],
+        "pixels": [
+          "..ooo.ooo..",
+          ".ogwaoawgo.",
+          ".ogogogogo.",
+          "ogaaaaaaago",
+          "oabbbbbbbao",
+          ".oaaaaaaao.",
+          "..ooooooo.."
+        ]
+      }
+    ]
+  },
+  "bear": {
+    "title": "Bear-ear hat",
+    "price": 12,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -5,
+          -4
+        ],
+        "pixels": [
+          "..oo...oo..",
+          ".oaao.oaao.",
+          ".oabaoabao.",
+          "oaaaaaaaaao",
+          "oabbbbbbbao",
+          ".oaaaaaaao.",
+          "..ooooooo.."
+        ]
+      }
+    ]
+  },
+  "witch": {
+    "title": "Witch hat",
+    "price": 16,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "species": [
+      "cat",
+      "dog"
+    ],
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -6,
+          -6
+        ],
+        "pixels": [
+          ".......o.....",
+          "......oao....",
+          ".....oaao....",
+          "....oabao....",
+          "....oabbao...",
+          "...oababao...",
+          ".ooaggaaaaoo.",
+          "oaaaaaaaaaaao",
+          ".ooooooooooo."
+        ]
+      }
+    ]
+  },
+  "wizard": {
+    "title": "Wizard hat",
+    "price": 16,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#48678f",
+        "#a1d8eb"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -5,
+          -6
+        ],
+        "pixels": [
+          ".....o....",
+          "....oao...",
+          "...oabao..",
+          "...oabbao.",
+          "..oabgao..",
+          "..oabwao..",
+          ".oabbbbao.",
+          "oaaaaaaaao",
+          ".oooooooo."
+        ]
+      }
+    ]
+  },
+  "beret": {
+    "title": "Berry beret",
+    "price": 10,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#b94b76",
+        "#f39ab2"
+      ],
+      "Pastel": [
+        "#466d57",
+        "#a4d28c"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -5,
+          -3
+        ],
+        "pixels": [
+          "....oo.....",
+          "..ooaaooo..",
+          ".oaabbaaao.",
+          "oabbbbbbbao",
+          ".oaaaaaaao.",
+          "..ooooooo.."
+        ]
+      }
+    ]
+  },
+  "cowboy": {
+    "title": "Cowboy hat",
+    "price": 15,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "species": [
+      "cat",
+      "dog"
+    ],
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -6,
+          -4
+        ],
+        "pixels": [
+          "....ooo......",
+          "...oaaaoo....",
+          "..oabbbaao...",
+          ".ooabbbbaooo.",
+          "oaaaggaagaaao",
+          ".oaaaaaaaaao.",
+          "..ooooooooo.."
+        ]
+      }
+    ]
+  },
+  "sleep_cap": {
+    "title": "Sleep cap",
+    "price": 10,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ],
+      "Pastel": [
+        "#48678f",
+        "#a1d8eb"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -5,
+          -5
+        ],
+        "pixels": [
+          ".......oo..",
+          ".....oowwo.",
+          "....oaawwo.",
+          "...oabbao..",
+          "..oabbbao..",
+          ".oabbbbao..",
+          "owwwwwwwo..",
+          ".ooooooo..."
+        ]
+      }
+    ]
+  },
+  "crown": {
+    "title": "Mini crown",
+    "price": 14,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -4,
+          -3
+        ],
+        "pixels": [
+          ".o..o..o.",
+          "ogoogoogo",
+          "oagagagao",
+          "oabwbwbao",
+          ".oaaaaao.",
+          "..ooooo.."
+        ]
+      }
+    ]
+  },
+  "winter": {
+    "title": "Winter bonnet",
+    "price": 16,
+    "slot": "head",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ],
+      "Pastel": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -5,
+          -4
+        ],
+        "pixels": [
+          "....oo....",
+          "...owwo...",
+          "..oaaaao..",
+          ".oaabbbao.",
+          "oaabbbbaao",
+          "owwwwwwwwo",
+          ".oooooooo."
+        ]
+      }
+    ]
+  },
+  "ribbon": {
+    "title": "Pink ribbon",
+    "price": 0,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#b94b76",
+        "#f39ab2"
+      ],
+      "Pastel": [
+        "#48678f",
+        "#a1d8eb"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "left_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "aa.aa",
+          "abbba",
+          "aa.aa"
+        ]
+      }
+    ]
+  },
+  "blue_ribbon": {
+    "title": "Blue ribbon",
+    "price": 6,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#48678f",
+        "#a1d8eb"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "left_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "aa.aa",
+          "abgba",
+          "aa.aa"
+        ]
+      }
+    ]
+  },
+  "double_bows": {
+    "title": "Double bows",
+    "price": 8,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "left_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "aa.aa",
+          "abbba",
+          "aa.aa"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "right_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "aa.aa",
+          "abbba",
+          "aa.aa"
+        ]
+      }
+    ]
+  },
+  "cherry": {
+    "title": "Cherry hair clip",
+    "price": 7,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#a24155",
+        "#ec747c"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "left_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "..gg.",
+          "..g.g",
+          ".aaa.",
+          "a..aa",
+          ".a.a."
+        ]
+      }
+    ]
+  },
+  "butterfly_clip": {
+    "title": "Butterfly clip",
+    "price": 8,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ],
+      "Pastel": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "left_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "b...b",
+          "ab.ba",
+          ".a.a.",
+          "ab.ba",
+          ".b.b."
+        ]
+      }
+    ]
+  },
+  "star_clip": {
+    "title": "Star hair clip",
+    "price": 7,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "left_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "..g..",
+          "agwga",
+          ".gbg.",
+          "g...g"
+        ]
+      }
+    ]
+  },
+  "daisy": {
+    "title": "Daisy flower",
+    "price": 7,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "left_ear",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "..w..",
+          ".www.",
+          "wwgww",
+          ".www.",
+          "..w.."
+        ]
+      }
+    ]
+  },
+  "flower": {
+    "title": "Flower crown",
+    "price": 14,
+    "slot": "ear",
+    "palettes": {
+      "Original": [
+        "#b94b76",
+        "#f39ab2"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "head",
+        "offset": [
+          -4,
+          -2
+        ],
+        "pixels": [
+          ".w.b.w.b.",
+          "wgwbgbwgw",
+          ".ggggggg."
+        ]
+      }
+    ],
+    "occupies": [
+      "head"
+    ]
+  },
+  "classic": {
+    "title": "Classic collar",
+    "price": 6,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#48678f",
+        "#a1d8eb"
+      ],
+      "Pastel": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "oaaao",
+          ".bbb."
+        ]
+      }
+    ]
+  },
+  "collar": {
+    "title": "Bell collar",
+    "price": 0,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#b94b76",
+        "#f39ab2"
+      ],
+      "Pastel": [
+        "#466d57",
+        "#a4d28c"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "oaaao",
+          ".bgb.",
+          "..gg."
+        ]
+      }
+    ]
+  },
+  "heart_collar": {
+    "title": "Heart pendant collar",
+    "price": 10,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "oaaao",
+          ".r.r.",
+          ".rrr.",
+          "..r.."
+        ]
+      }
+    ]
+  },
+  "star_collar": {
+    "title": "Star pendant collar",
+    "price": 10,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#48678f",
+        "#a1d8eb"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "aaaaa",
+          "..g..",
+          ".ggg.",
+          "..g.."
+        ]
+      }
+    ]
+  },
+  "pearls": {
+    "title": "Pearl necklace",
+    "price": 10,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#81708b",
+        "#eee4f4"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "w...w",
+          ".w.w.",
+          "..w.."
+        ]
+      }
+    ]
+  },
+  "bowtie": {
+    "title": "Bow tie",
+    "price": 8,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#b94b76",
+        "#f39ab2"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "aa.aa",
+          "abgba",
+          "aa.aa"
+        ]
+      }
+    ]
+  },
+  "bandana": {
+    "title": "Bandana",
+    "price": 8,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#a24155",
+        "#ec747c"
+      ],
+      "Pastel": [
+        "#466d57",
+        "#a4d28c"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "aaaaa",
+          ".abg.",
+          "..a.."
+        ]
+      }
+    ]
+  },
+  "scarf": {
+    "title": "Knitted scarf",
+    "price": 10,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#48678f",
+        "#a1d8eb"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "aaaaa",
+          "bbaaa",
+          "ab...",
+          "ba...",
+          "ww..."
+        ]
+      }
+    ]
+  },
+  "lace": {
+    "title": "Lace collar",
+    "price": 9,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#81708b",
+        "#eee4f4"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "wwwww",
+          "w.w.w",
+          ".w.w."
+        ]
+      }
+    ]
+  },
+  "friendship": {
+    "title": "Friendship necklace",
+    "price": 9,
+    "slot": "neck",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "neck",
+        "offset": [
+          -3,
+          -1
+        ],
+        "pixels": [
+          "aaaaaaa",
+          "a.....a"
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "neck",
+        "offset": [
+          -2,
+          -1
+        ],
+        "pixels": [
+          "r...g",
+          ".b.a.",
+          "..w.."
+        ]
+      }
+    ]
+  },
+  "glasses": {
+    "title": "Round glasses",
+    "price": 9,
+    "slot": "face",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ],
+      "Pastel": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "eyes",
+        "offset": [
+          -5,
+          -2
+        ],
+        "pixels": [
+          ".ooo..ooo.",
+          "a...oo...a",
+          "o...oo...o",
+          ".obo..obo."
+        ]
+      }
+    ]
+  },
+  "heart_glasses": {
+    "title": "Heart-shaped glasses",
+    "price": 12,
+    "slot": "face",
+    "palettes": {
+      "Original": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "eyes",
+        "offset": [
+          -4,
+          -2
+        ],
+        "pixels": [
+          "a.a..a.a",
+          "aaabbaaa",
+          ".aa..aa.",
+          "..a..a.."
+        ]
+      }
+    ]
+  },
+  "sunglasses": {
+    "title": "Sunglasses",
+    "price": 10,
+    "slot": "face",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "eyes",
+        "offset": [
+          -5,
+          -2
+        ],
+        "pixels": [
+          "aaaaaaaaaa",
+          "abbbaaabba",
+          ".aaa..aaa."
+        ]
+      }
+    ]
+  },
+  "reading": {
+    "title": "Reading glasses",
+    "price": 9,
+    "slot": "face",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "eyes",
+        "offset": [
+          -5,
+          -2
+        ],
+        "pixels": [
+          "..........",
+          "aaaaaaaaaa",
+          "a..a..a..a",
+          "aaaa..aaaa"
+        ]
+      }
+    ]
+  },
+  "blush": {
+    "title": "Blush",
+    "price": 5,
+    "slot": "face",
+    "palettes": {
+      "Original": [
+        "#b94b76",
+        "#f39ab2"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "face",
+        "offset": [
+          -5,
+          -2
+        ],
+        "pixels": [
+          "aa......aa",
+          "bb......bb"
+        ]
+      }
+    ]
+  },
+  "bandage": {
+    "title": "Decorative bandage",
+    "price": 6,
+    "slot": "face",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "face",
+        "offset": [
+          -5,
+          -2
+        ],
+        "pixels": [
+          "......aaa.",
+          ".....abga.",
+          ".....aaa.."
+        ]
+      }
+    ]
+  },
+  "butterfly_wings": {
+    "title": "Butterfly wings",
+    "price": 16,
+    "slot": "back",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ],
+      "Pastel": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "back",
+        "offset": [
+          1,
+          -12
+        ],
+        "pixels": [
+          ".oo......oo.",
+          "oaaoo..ooaao",
+          "oabbaooabbao",
+          "oabbbaabbbao",
+          ".oabbbbbbao.",
+          ".oaabbaabao.",
+          "..oaaooaao..",
+          "...oo..oo..."
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "back",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          ".g.g.",
+          "..a.."
+        ]
+      }
+    ]
+  },
+  "angel_wings": {
+    "title": "Angel wings",
+    "price": 17,
+    "slot": "back",
+    "palettes": {
+      "Original": [
+        "#81708b",
+        "#eee4f4"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "back",
+        "offset": [
+          1,
+          -12
+        ],
+        "pixels": [
+          ".oo......oo.",
+          "owwo....owwo",
+          "owawoooowawo",
+          ".owwawawwwo.",
+          ".oawwwwwwao.",
+          "..owwwwwwo..",
+          "...oooooo..."
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "back",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          "..gg.",
+          "..w.."
+        ]
+      }
+    ]
+  },
+  "bat_wings": {
+    "title": "Bat wings",
+    "price": 16,
+    "slot": "back",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "back",
+        "anchor": "back",
+        "offset": [
+          1,
+          -12
+        ],
+        "pixels": [
+          ".o........o.",
+          "oaoo....ooao",
+          "obaao..oaabo",
+          "oabaaooaabao",
+          "oabbbaabbbao",
+          "oaaoaooaoaao",
+          ".oo.o..o.oo."
+        ]
+      },
+      {
+        "pass": "front",
+        "anchor": "back",
+        "offset": [
+          -2,
+          -2
+        ],
+        "pixels": [
+          ".a.a.",
+          "..b.."
+        ]
+      }
+    ]
+  },
+  "backpack": {
+    "title": "Mini backpack",
+    "price": 13,
+    "slot": "back",
+    "palettes": {
+      "Original": [
+        "#466d57",
+        "#a4d28c"
+      ],
+      "Pastel": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "back",
+        "offset": [
+          -5,
+          -3
+        ],
+        "pixels": [
+          "..oooo..",
+          ".oaabbo.",
+          "oabbabbo",
+          "oabggbbo",
+          ".oooooo."
+        ]
+      }
+    ]
+  },
+  "raincoat": {
+    "title": "Raincoat",
+    "price": 14,
+    "slot": "body",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ],
+      "Pastel": [
+        "#48678f",
+        "#a1d8eb"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "body",
+        "offset": [
+          -5,
+          -3
+        ],
+        "pixels": [
+          "..oooooo...",
+          ".oaaaaaaoo.",
+          "oabbbbbbbao",
+          "oabggbbbbao",
+          ".oabababao.",
+          "..oaoooao..",
+          "...o...o..."
+        ]
+      }
+    ]
+  },
+  "sweater": {
+    "title": "Cosy sweater",
+    "price": 14,
+    "slot": "body",
+    "palettes": {
+      "Original": [
+        "#66507e",
+        "#bd9edf"
+      ],
+      "Pastel": [
+        "#b94b76",
+        "#f39ab2"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "body",
+        "offset": [
+          -5,
+          -3
+        ],
+        "pixels": [
+          "...ooooo...",
+          "..oaaaaao..",
+          ".obbbbbbbo.",
+          "oababababao",
+          ".obbbbbbbo.",
+          "..oaaaaao..",
+          "...ooooo..."
+        ]
+      }
+    ]
+  },
+  "cape": {
+    "title": "Cape",
+    "price": 12,
+    "slot": "body",
+    "palettes": {
+      "Original": [
+        "#a24155",
+        "#ec747c"
+      ],
+      "Pastel": [
+        "#66507e",
+        "#bd9edf"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "body",
+        "offset": [
+          -5,
+          -3
+        ],
+        "pixels": [
+          "....oo.....",
+          "...oaaoo...",
+          "..oabbaao..",
+          ".oabbbbao..",
+          "oabbbbbbao.",
+          "oaaaaaaaao.",
+          ".oooooooo.."
+        ]
+      }
+    ]
+  },
+  "basket": {
+    "title": "Small flower basket",
+    "price": 11,
+    "slot": "body",
+    "palettes": {
+      "Original": [
+        "#a96a36",
+        "#f9ce72"
+      ]
+    },
+    "layers": [
+      {
+        "pass": "front",
+        "anchor": "chest",
+        "offset": [
+          -3,
+          -3
+        ],
+        "pixels": [
+          "..o.o..",
+          ".oworo.",
+          "..ogo..",
+          ".oaaao.",
+          "oabbbao",
+          ".oaaao.",
+          "..ooo.."
+        ]
+      }
+    ]
+  }
+}

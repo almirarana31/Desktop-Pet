@@ -1,18 +1,57 @@
-# Pocket Companion
+<div align="center">
+  <img src="src/pocket_companion/assets/sprites/idle_0.png" alt="Pixel-art cat" width="96" />
+  <img src="src/pocket_companion/assets/sprites/dog_idle_0.png" alt="Pixel-art dog" width="96" />
+  <img src="src/pocket_companion/assets/sprites/bunny_idle_0.png" alt="Pixel-art bunny" width="96" />
 
-Pocket Companion is a small animated desktop pet for Windows 10 and 11.
-Make a cat, dog, or bunny your own, care for it between tasks, and earn
-coins for the Pocket boutique. It runs offline without accounts,
-payments, or telemetry.
+  <h1>Pocket Companion</h1>
+  <p><strong>A tiny pet for the corner of your screen.</strong></p>
+  <p>Pick a pixel pal, dress them up, and take little breaks together.</p>
 
-## Run on Windows
+  <a href="RELEASE_NOTES.md"><img alt="Version 1.5.2" src="https://img.shields.io/badge/version-1.5.2-f6c3d7?style=for-the-badge" /></a>
+  <a href="#-getting-started"><img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-c6defe?style=for-the-badge" /></a>
+  <a href="pyproject.toml"><img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-f9dfae?style=for-the-badge" /></a>
+  <a href="requirements.txt"><img alt="Built with PySide6" src="https://img.shields.io/badge/GUI-PySide6-c6e8d5?style=for-the-badge" /></a>
+  <a href="#-saves-and-privacy"><img alt="Offline play" src="https://img.shields.io/badge/play-offline-ddcff5?style=for-the-badge" /></a>
+  <a href="src/pocket_companion/assets/LICENSE.txt"><img alt="Pixel art CC0 1.0" src="https://img.shields.io/badge/pixel%20art-CC0%201.0-fad2bc?style=for-the-badge" /></a>
+</div>
 
-Extract `release/PocketCompanion-v1.5.2-Windows.zip` and open
-`PocketCompanion.exe` from the extracted
-`PocketCompanion` directory. Keep the executable and its `_internal` folder
-together. The app is unsigned, so Windows SmartScreen may show a warning.
+## 🐾 Meet your pocket pal
 
-To run from source, use 64-bit Python 3.12 and PowerShell in the project folder.
+Pocket Companion is a cosy desktop pet for Windows. A cat, dog, or bunny
+roams in a small transparent overlay while you work. Give them a snack,
+pick an outfit, or settle in for a focus session. Everything is saved locally.
+
+- **Raise a pet.** Feed, pet, play, and rest together. Affection levels unlock
+  coin rewards.
+- **Dress them up.** Mix coats, eye colours, and accessories across six
+  equipment slots, then nudge each piece into place.
+- **Find your rhythm.** Start a focus session or choose a quieter setup
+  with stationary mode, reduced motion, and adjustable speech bubbles.
+- **Make it yours.** Six themes, five size presets, and a choice of personalities
+  give the same little pet very different moods.
+
+[Getting started](#-getting-started) · [Wardrobe](#-wardrobe-and-accessories) ·
+[Focus and coins](#-focus-and-coins) · [Saves](#-saves-and-privacy) ·
+[Developer guide](#-developer-guide)
+
+## 🌱 Getting started
+
+### Open a Windows build
+
+If you have built or received `PocketCompanion-v1.5.2-Windows.zip`, extract it
+into a new folder and open **PocketCompanion.exe**. Keep the `_internal`
+folder beside the executable. The build is unsigned, so Windows SmartScreen
+may display a warning.
+
+From a source checkout, use the build instructions in the
+[developer guide](#-developer-guide) to create the ZIP yourself. The app
+targets Windows 10 and 11 x64. See the [QA report](QA_REPORT.md) for the
+verified environment and remaining platform checks.
+
+### Run from source
+
+Install 64-bit Python 3.12, then run these commands in PowerShell from the
+repository folder.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -21,151 +60,172 @@ $env:PYTHONPATH = (Join-Path $PWD 'src')
 .\.venv\Scripts\python.exe -m pocket_companion
 ```
 
-To set up offline, use a local wheelhouse containing the pinned packages.
+<details>
+<summary>Install the dependencies offline using a local wheelhouse</summary>
+
+Keep the pinned packages and their dependencies in a local folder, then use
+this install command in place of the regular pip step.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install --no-index --find-links C:\path\to\wheelhouse -r requirements.txt
 ```
 
-## Controls
+</details>
 
-- Click the pet for care and stats. Drag it to move it, or right-click it for
-  the pet menu.
-- Choose **Pet Size** in the pet or tray menu, or use the wardrobe’s **Desktop** tab.
-  The five presets are Tiny (50%), Small (75%), Normal (100%), Large (150%),
-  and Extra Large (200%). The wardrobe includes a live preview, a current size
-  indicator and increase, decrease and reset controls. The chosen size is saved.
-- The first launch opens a short tutorial with the naming prompt.
-  **Getting started** in the pet and tray menus reopens the instructions.
-- Use the notification-area icon to show or hide the pet, pause movement,
-  open the wardrobe, boutique or focus timer, save or quit. When the tray is unavailable, a
-  Desktop controls window provides the same actions.
-- Use the **Pet wardrobe** to preview a species, colours, patterns, expressions,
-  accessories and animations. The accessory grid can filter by category,
-  ownership, equipped items or favourites. Selecting an item previews it
-  immediately. Clicking a compatible owned accessory stages it even if you
-  switch tabs. Use **Left / right** and **Up / down** to adjust its placement
-  in the preview. **Apply to Desktop** saves the outfit and placement.
-  **Reset Placement** returns the item to its default anchor.
-  Theme previews update open app windows
-  immediately. Apply saves the draft and Cancel restores the saved theme.
-  Reset to Default resets the draft. Reset pet progress is a separate
-  confirmed action with a pre-reset backup.
-- The redesigned cat, dog and bunny are built from original 48×48 pixel
-  matrices. The Colours tab includes 24 species coat choices plus the
-  existing boutique palettes. Primary coat, secondary fur, pattern,
-  eyes and ears remain independently adjustable.
-- The **Pocket boutique** offers two free starter accessories and paid
-  virtual cosmetics. Inspect any item in the preview, buy it with coins,
-  and equip or unequip it from the boutique or wardrobe. A daily check-in
-  earns 3 coins. The first feed, pet, and play action of each local day
-  each earns 1 coin, with 3 bonus coins for completing all three. Each
-  new affection level earns 4 coins.
-- The 43 accessories span six slots. A hat, glasses, collar and backpack
-  can be worn together. Items that share a slot replace one another. A flower
-  crown uses both the headwear and ear slots. When a species cannot wear an
-  equipped item, it is set aside and returns with a compatible species
-  unless you remove or replace it.
-- The **Personality** tab shows descriptions and previews a representative animation.
-  Changing the personality keeps current care statistics, affection,
-  coins, focus history and inventory. Use **Preview speech bubble** to see
-  the current personality, theme and speech text size together.
-- **Desktop** settings include pet size, speed, movement frequency, free
-  roaming, taskbar-edge movement, stationary mode, preferred monitor,
-  focus pause, bubble frequency and text size, quiet mode, reduced motion, and sound
-  volume. Sound and startup are off by default. The Windows startup toggle
-  is available in the packaged executable and writes a per-user startup
-  preference when applied.
-- The focus panel offers 15, 25 and 50-minute presets and custom 1–120-minute
-  sessions. A completed session adds 10 coins and 5 affection. In-progress
-  sessions reopen paused after a restart.
+### First launch and controls
 
-## Saves, privacy and uninstall
+Name your companion in the welcome tutorial. To revisit the guide, choose
+**Getting started** from the pet or tray menu.
 
-Saves live in Qt's AppLocalDataLocation, typically
-`%LOCALAPPDATA%\Pocket Companion`. The directory contains the primary JSON
-save, its backup, any recovery archives, a lock and rotating diagnostics.
-It may also contain a pre-reset save. After a write error, use **Save now**
-from the pet menu to retry.
-Version 1.5.2 reads schema 1–6 saves. A legacy single accessory becomes
-an outfit entry, with its original colour and ownership intact. Existing
-coats and palettes retain their save IDs. New settings use safe defaults.
+| Action | Where to do it |
+| --- | --- |
+| Check stats, feed, pet, play, or rest | Click the pet |
+| Move your companion | Drag the visible sprite |
+| Open the wardrobe, boutique, or focus timer | Right-click the pet or use the notification-area icon |
+| Change size | Choose **Pet Size**, or open **Wardrobe → Desktop** for a live preview |
+| Pause, hide, restore, save, or quit | Use the pet menu, tray menu, or Desktop controls window if the tray is unavailable |
 
-Turn off the startup setting if you enabled it. Quit the app and delete
-its extracted folder to uninstall. To also remove
-your pet, focus history and diagnostics, delete the app data directory after
-backing up any progress you want to keep.
+| Size | Tiny | Small | Normal | Large | Extra Large |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Scale | 50% | 75% | 100% | 150% | 200% |
+| Logical pixels | 48 | 72 | 96 | 144 | 192 |
 
-The program does not access the network, inspect other apps, capture screens
-or monitor system-wide input. Artwork was generated for this project and is
-dedicated under CC0. See [asset license](src/pocket_companion/assets/LICENSE.txt).
+## 🎀 Wardrobe and accessories
 
-## Build and test
+<div align="center">
+  <img src="qa/accessory-placement.png" alt="Pocket Companion wardrobe with a cat wearing a bell collar and controls for adjusting accessory placement" width="780" />
+</div>
+
+1. Open **Wardrobe → Accessories** and click a compatible item you own.
+2. Look for **Pending Apply**. You can switch wardrobe tabs and keep the item
+   staged.
+3. Use **Left / right** and **Up / down** to move the item in the live preview.
+4. Select **Apply to Desktop** to save the outfit and its placement.
+   **Reset Placement** puts an item back at its default anchor.
+
+Start with the free **Pink ribbon** and **Bell collar**. Search or filter the
+43 accessories by category, ownership, equipped status, or favourites.
+Locked items can be previewed before buying them in the boutique.
+
+The six slots are **headwear**, **hair and ears**, **neck**, **face**, **back**,
+and **body**. Items sharing a slot replace each other. A flower crown occupies
+both the headwear and ear slots. Species-incompatible gear is set aside and
+can return when you switch back to a compatible species. Placement is saved
+per species and accessory and follows your pet when they turn.
+
+| Wardrobe tab | What you can change |
+| --- | --- |
+| **Appearance** | Name, species, and expression |
+| **Colours** | Coat, secondary fur, pattern, eyes, and ears |
+| **Accessories** | Outfit, colour variants, favourites, and placement |
+| **Personality** | Movement and behaviour style, with an animation preview |
+| **Themes** | Strawberry Milk, Matcha Garden, Lavender Dream, Peach Cloud, Blueberry Sky, or Midnight Moon |
+| **Desktop** | Size, roaming mode, speed, monitor, speech, quiet mode, sound, and startup options |
+
+**Cancel** discards the draft and restores the saved theme. **Restore Defaults**
+resets the draft. **Reset pet progress** is a separate confirmed action that
+creates a backup before resetting.
+
+See the [coat collection](qa/coat-contact.png), [accessory catalogue](qa/accessory-contact.png),
+or [speech bubble examples](qa/speech-contact.png).
+
+## ⏳ Focus and coins
+
+Choose **15, 25, or 50 minutes**, or enter a custom duration from **1 to 120
+minutes**. You can pause, resume, or cancel. An unfinished session reopens
+paused after a restart. The desktop settings can pause roaming during focus.
+
+| Activity | Reward |
+| --- | --- |
+| Finish a focus session | 10 coins and 5 affection |
+| Daily check-in | 3 coins |
+| First feed, pet, and play of the local day | 1 coin per action |
+| Complete all three daily care actions | 3 bonus coins |
+| Reach a new affection level | 4 coins |
+
+Coins are earned in the app and spent in the **Pocket boutique**. A completed
+focus session is rewarded once. Cancelling a session earns no reward.
+
+## 💾 Saves and privacy
+
+Your save folder is usually `%LOCALAPPDATA%\Pocket Companion`. The app runs
+offline and uses no accounts, telemetry, or screen captures.
+
+| File | Purpose |
+| --- | --- |
+| `companion.json` | Pet progress, wardrobe, focus history, and settings |
+| `companion.backup.json` | Recovery copy if the primary save is damaged |
+| `companion.before-reset.json` | Snapshot made before a confirmed progress reset |
+| `companion.log` | Local diagnostic log |
+
+Version 1.5.2 reads save schemas 1–6. When upgrading, quit the older copy
+before starting the new executable. You can back up the save folder while the
+app is closed. If a write fails, **Save now** in the pet menu retries it.
+
+To uninstall, turn off **Launch when I sign in to Windows** if you enabled
+it, quit the app, and delete the extracted app folder. To remove your progress
+too, back up the save folder and then delete it separately.
+
+## 🛠 Developer guide
+
+### Build, test, and inspect
+
+With the environment from [Run from source](#run-from-source) ready, run:
 
 ```powershell
+.\.venv\Scripts\python.exe -m pytest
+$env:QT_QPA_PLATFORM = 'windows'
+.\.venv\Scripts\python.exe -m pytest
+Remove-Item Env:QT_QPA_PLATFORM
 .\.venv\Scripts\python.exe scripts\build_release.py
 ```
 
-Use the Python environment from **Run on Windows**. The release script regenerates
-assets, runs both Qt test suites, builds and smoke-tests the extracted app,
-then writes one versioned Windows ZIP in `release/` and prints its SHA-256.
-Rebuilding the same version replaces the archive after verification.
-To run tests separately, use `.\.venv\Scripts\python.exe -m pytest`.
-Set `$env:QT_QPA_PLATFORM = 'windows'` to exercise the Windows Qt backend.
+The release command regenerates sprites, tests both Qt backends, builds the
+Windows executable with PyInstaller, and smoke-tests a clean extraction.
+The resulting ZIP is written to `release/` along with a SHA-256 printed in
+the console.
 
-For a standalone packaging check, extract the ZIP to an empty folder with
-no source checkout and use PowerShell from the extracted app folder.
+To smoke-test a packaged build on its own, run the following from the
+extracted app folder. Exit code `0` means the app started, rendered the
+pet, and saved and reloaded the test outfit in temporary data.
 
 ```powershell
 $p = Start-Process .\PocketCompanion.exe -ArgumentList '--smoke-test' -PassThru -Wait
 $p.ExitCode
 ```
 
-Exit code 0 confirms that the native application started, loaded all species
-and accessory layers, opened the wardrobe and boutique, displayed a speech
-bubble, resized the pet, and read the chosen size back from a temporary save.
+<details>
+<summary>Source map and art tools</summary>
 
-See [QA_REPORT.md](QA_REPORT.md) for test results and [RELEASE_NOTES.md](RELEASE_NOTES.md)
-for version 1.5 changes and remaining platform checks.
+| Path | What lives there |
+| --- | --- |
+| [`src/pocket_companion/domain/`](src/pocket_companion/domain) | Pet behaviour, focus timing, inventory, and cosmetics |
+| [`src/pocket_companion/ui/`](src/pocket_companion/ui) | Desktop overlay, wardrobe, tray, themes, and speech |
+| [`src/pocket_companion/services/`](src/pocket_companion/services) | Save migration, screen geometry, and sprite compositing |
+| [`src/pocket_companion/assets/`](src/pocket_companion/assets) | Original 48×48 pixel matrices, palettes, attachment points, and sprites |
+| [`tests/`](tests) | Behaviour, rendering, persistence, and UI regressions |
+| [`tools/`](tools) | Sprite generator and contact-sheet renderer |
 
-Before public binary distribution, review the bundled Qt for Python licensing
-and arrange corresponding source availability for the exact Qt binaries.
-See [Qt's distribution guidance](https://www.qt.io/development/open-source-lgpl-obligations).
-The verification ZIP is unsigned.
+To regenerate the sprite contact sheets, set `PYTHONPATH` to `src` and
+run `python tools/contact_sheets.py qa` from the project root using the
+Windows Qt backend.
 
-Sprite and attachment contact sheets are in [qa](qa). To regenerate them,
-set `PYTHONPATH` to the source folder and run
-`python tools/contact_sheets.py qa` using the Windows Qt backend.
-The sheets cover every animation state, coat preset and accessory
-category, plus mirrored outfits, all five size presets and bubble
-placement examples.
+</details>
 
-## Interactive Windows acceptance checklist
+### Testing and troubleshooting
 
-- Open a document, type while the pet roams, and check that the editor retains
-  focus. Check that the pet background is transparent and only a small
-  window occupies desktop space.
-- Move the taskbar or change display scaling while the app is open. Drag the
-  pet between monitors, including one left of the primary, then disconnect a
-  monitor. Check that the pet stays in a usable work area.
-- Hide and restore the pet through the Windows tray. Feed, pet, play, sleep
-  and wake. Close each panel and check that the pet stays available.
-- Cycle themes, preview costumes on all species, buy an item and check that
-  it is equipped after a restart. Test chimes with sound enabled, then enable
-  startup, sign out and back in, and disable it again.
-- Run a one-minute focus session, close and reopen the app, and confirm a
-  single reward. Also quit midway through a session and verify paused restore.
-- Quit through the tray and verify the pet and tray icon disappear. Repeat
-  from the extracted ZIP without the source checkout.
+- **The pet is hidden.** Choose **Show pet** from the Windows tray or the
+  **Desktop controls** window.
+- **An accessory is visible in the wardrobe only.** Open the **Owned**
+  filter, click the item, and select **Apply to Desktop**.
+- **The window is hard to find after a monitor change.** Open the tray menu
+  and choose **Reset position**.
+- **You see an application-already-running prompt.** Quit the existing
+  instance through its tray menu before opening another copy.
 
-## Known limitations
+See [QA results and manual checks](QA_REPORT.md) and [release notes](RELEASE_NOTES.md)
+for verification details. Before publicly distributing a Windows binary,
+review the applicable Qt terms and arrange corresponding source availability
+for the bundled libraries. [Qt distribution guidance](https://www.qt.io/development/open-source-lgpl-obligations)
 
-The pet uses its visible sprite and effects as the mouse interaction area.
-Fullscreen apps can be accommodated with manual hide or movement pause.
-Click-through is deferred. Some broad hats fit cats and dogs only.
-Completed sessions can raise tray notifications subject to Windows settings.
-Windows controls native title bars and notification presentation.
-Integer sprite scaling is used at 48, 96, 144 and 192 px on a 100% scale display.
-Other sizes and DPI settings use nearest-neighbour scaling.
-The interactive checklist includes display and shell behavior that Qt smoke
-tests alone cannot verify.
+The original pixel art is dedicated under **CC0 1.0**. [Artwork license](src/pocket_companion/assets/LICENSE.txt)
